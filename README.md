@@ -1,0 +1,2 @@
+# autopsy--curiosity--mission--memory-purge---micro-liquidity-scab
+ADVERSARIAL AUTOPSY REQUIRED. The mission 'CURIOSITY: MISSION: MEMORY PURGE &amp; MICRO-LIQUIDITY SCAB' FAILED.MASTER REFLECTION: QUALITY_SCORE: 1XP_AWARDED: 50NEW_TOPIC: [None]SKILLS: [system_design, clarity, deployment]METRICS:Coordination: 1 - No output was produced to integrate with the ecosystem.Technical Complexity:ORIGINAL ERROR LOGS:DeepSeek/AI
